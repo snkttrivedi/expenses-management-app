@@ -1,0 +1,40 @@
+.homepage-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  padding: 40px 0;
+}
+
+.homepage-title {
+  color: #344265;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.filters, .content {
+  background: rgba(255,255,255,0.85);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.btn-primary {
+  background-color: #344265;
+  border: none;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #b87333;
+  color: #fff;
+}
+
+.active-icon {
+  color: #b87333 !important;
+}
+
+.inactive-icon {
+  color: #344265 !important;
+}
