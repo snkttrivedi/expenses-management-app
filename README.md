@@ -19,16 +19,16 @@ An all-in-one MERN stack web application to track, analyze, and manage your expe
 
 
 1. ### Register Page
-	![Register Page](attachments/4e2e2e2e-5e2e-4e2e-8e2e-0e2e2e2e2e2e.png)
+	![Register Page](screenshots/register.png)
 
 2. ### Login Page
-	![Login Page](attachments/2e2e2e2e-3e2e-4e2e-8e2e-0e2e2e2e2e2e.png)
+	![Login Page](screenshots/login.png)
 
 3. ### Dashboard Analytics
-	![Dashboard Analytics](attachments/0e2e2e2e-1e2e-4e2e-8e2e-0e2e2e2e2e2e.png)
+	![Dashboard Analytics](screenshots/dashboard.png)
 
 4. ### Transactions Table
-	![Transactions Table](attachments/6e2e2e2e-7e2e-4e2e-8e2e-0e2e2e2e2e2e.png)
+	![Transactions Table](screenshots/transactions.png)
 
 ## Getting Started
 
